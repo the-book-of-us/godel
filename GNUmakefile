@@ -3,6 +3,6 @@ OPEN ?= xdg-open
 
 .PHONY: pdf open-pdf open
 pdf: gödel.pdf
+	$(OPEN) "$<"
 
 open open-pdf: pdf
-	$(OPEN) "gödel.pdf"
