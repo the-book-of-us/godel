@@ -6,3 +6,7 @@ pdf: gödel.pdf
 	$(OPEN) "$<"
 
 open open-pdf: pdf
+
+
+.PHONY: db
+db: ; @cat -- README.md
